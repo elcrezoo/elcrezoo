@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Enes%20Bozkurt&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Mechatronics%20Engineer%20%C2%B7%20AI%20%26%20Software&descAlignY=60&descSize=18" />
+<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Enes%20Bozkurt&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Mechatronics%20Engineer%20%C2%B7%20AI%20%26%20Software&descAlignY=60&descSize=18](https://avatars.githubusercontent.com/u/91954062?v=4)" />
 
 <div align="center">
 
